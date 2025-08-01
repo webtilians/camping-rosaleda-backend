@@ -1,0 +1,27 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Environment Management
+python-dotenv==1.0.0
+
+# LangChain Core
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+langchain-core==0.1.0
+
+# OpenAI
+openai==1.6.1
+
+# Vector Store and Embeddings
+faiss-cpu==1.7.4
+
+# Data Validation
+pydantic==2.5.2
+
+# CORS Support
+# (incluido en fastapi, no requiere instalación separada)
+
+# Database (SQLite viene con Python por defecto)
+# sqlite3 viene incluido con Python
